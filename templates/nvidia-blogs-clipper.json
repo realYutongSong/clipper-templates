@@ -1,0 +1,58 @@
+{
+	"schemaVersion": "0.1.0",
+	"name": "Nvidia Blogs",
+	"behavior": "create",
+	"noteContentFormat": "{{selectorHtml:.entry-content|replace:'/<mjx-container\\b[^>]*>[\\s\\S]*?<mjx-math\\b[^>]*?data-latex=\"([^\"]*)\"[\\s\\S]*?<\\/mjx-container>/g':'<math data-latex=\"$1\">x</math>'|markdown}}",
+	"properties": [
+		{
+			"name": "title",
+			"value": "{{title}}",
+			"type": "text"
+		},
+		{
+			"name": "source",
+			"value": "{{url}}",
+			"type": "text"
+		},
+		{
+			"name": "author",
+			"value": "{{author|split:\\\", \\\"|wikilink|join}}",
+			"type": "multitext"
+		},
+		{
+			"name": "org",
+			"value": "[[Nvidia]]",
+			"type": "multitext"
+		},
+		{
+			"name": "published",
+			"value": "{{published}}",
+			"type": "date"
+		},
+		{
+			"name": "created",
+			"value": "{{date}}",
+			"type": "date"
+		},
+		{
+			"name": "type",
+			"value": "",
+			"type": "multitext"
+		},
+		{
+			"name": "description",
+			"value": "",
+			"type": "text"
+		},
+		{
+			"name": "tags",
+			"value": "clippings",
+			"type": "multitext"
+		}
+	],
+	"triggers": [
+		"https://developer.nvidia.com/blog/"
+	],
+	"noteNameFormat": "{{title}}",
+	"path": "Clippings"
+}
