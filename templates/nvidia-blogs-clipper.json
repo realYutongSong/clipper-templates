@@ -2,7 +2,7 @@
 	"schemaVersion": "0.1.0",
 	"name": "Nvidia Blogs",
 	"behavior": "create",
-	"noteContentFormat": "{{selectorHtml:.entry-content|replace:'/<mjx-container\\b[^>]*>[\\s\\S]*?<mjx-math\\b[^>]*?data-latex=\"([^\"]*)\"[\\s\\S]*?<\\/mjx-container>/g':'<math data-latex=\"$1\">x</math>'|markdown}}",
+	"noteContentFormat": " {{selectorHtml:.entry-content|remove_html:(\".heading-anchor-link\")|replace:'/\\u00a0/g':' '|replace:'/<div[^>]*class=[^>]*syntaxhighlighter[^>]*\\s([a-zA-Z0-9+#-]+)[^>]*>([\\s\\S]*?<\\/table>)<\\/div>/g':'<pre><code\n class=\"language-$1\">$2</code></pre>'|replace:'/<div[^>]*class=[^>]*line[^>]*>/g':'\\n'|replace:'/<mjx-container\\b[^>]*>[\\s\\S]*?<mjx-math\\b[^>]*?data-latex=\"([^\"]*)\"[\\s\\S]*?<\\/mjx-container>/g':'<math data-latex=\"$1\">x</math>'|markdown}}",
 	"properties": [
 		{
 			"name": "title",
