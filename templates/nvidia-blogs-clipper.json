@@ -1,6 +1,6 @@
 {
 	"schemaVersion": "0.1.0",
-	"name": "Nvidia Blogs",
+	"name": "NVIDIA Blogs",
 	"behavior": "create",
 	"noteContentFormat": "{{selectorHtml:.entry-content|remove_html:(\".heading-anchor-link\")|replace:'/\\u00a0/g':' '|replace:'/\\t/g':'    '|replace:'/<img([^>]*?)src=\"data[^\"]*\"([^>]*?)data-src=\"([^\"]*)\"([^>]*)>/g':'<img$1src=\"$3\"$2$4>'|replace:'/<pre[^>]*brush[^a-zA-Z]*([a-zA-Z0-9+#-]+)[^>]*>([\\s\\S]*?)<\\/pre>/g':'<pre><code class=\"language-$1\">$2</code></pre>'|replace:'/<div[^>]*class=[^>]*syntaxhighlighter[^>]*\\s([a-zA-Z0-9+#-]+)[^>]*>([\\s\\S]*?<\\/table>)<\\/div>/g':'<pre><code class=\"language-$1\">$2</code></pre>'|replace:'/<div[^>]*class=[^>]*line[^>]*>/g':'\\n'|replace:'/<mjx-container\\b[^>]*>[\\s\\S]*?<mjx-math\\b[^>]*?data-latex=\"([^\"]*)\"[\\s\\S]*?<\\/mjx-container>/g':'<math data-latex=\"$1\">x</math>'|markdown|replace:'/(!\\[[^\\]]*\\]\\([^)]*\\))\\n+\\1/g':'$1'}}",
 	"properties": [
@@ -21,7 +21,7 @@
 		},
 		{
 			"name": "org",
-			"value": "[[Nvidia]]",
+			"value": "[[NVIDIA]]",
 			"type": "multitext"
 		},
 		{
