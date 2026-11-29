@@ -8,6 +8,7 @@ Generic templates
 
 Specific Websites
 
-- [Nvidia Blogs](/templates/nvidia-blogs-clipper.json)
+- [NVIDIA Blogs](/templates/nvidia-blogs-clipper.json)
 - [Wikipedia](/templates/wikipedia-clipper.json)
 - [Arxiv](/templates/arxiv-clipper.json)
+- [Youtube](/templates/youtube-clipper.json)
