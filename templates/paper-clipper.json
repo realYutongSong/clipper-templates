@@ -1,8 +1,8 @@
 {
 	"schemaVersion": "0.1.0",
-	"name": "arXiv",
+	"name": "Paper",
 	"behavior": "create",
-	"noteContentFormat": "{{content}}",
+	"noteContentFormat": "",
 	"properties": [
 		{
 			"name": "title",
@@ -16,12 +16,12 @@
 		},
 		{
 			"name": "author",
-			"value": "{{selector:.ltx_authors .ltx_personname|wikilink|join}}",
+			"value": "{{author|split:\\\", \\\"|wikilink|join}}",
 			"type": "multitext"
 		},
 		{
 			"name": "published",
-			"value": "{{selector:#watermark-tr|replace:\\\"/.*] /\\\":\\\"\\\"|date:(\\\"YYYY-MM-DD\\\", \\\"D MMM YYYY\\\")}}",
+			"value": "{{published}}",
 			"type": "date"
 		},
 		{
@@ -41,13 +41,13 @@
 		},
 		{
 			"name": "tags",
-			"value": "clippings, papers",
+			"value": "papers",
 			"type": "multitext"
 		}
 	],
 	"triggers": [
-		"https://arxiv.org/html/"
+		"https://arxiv.org/abs/"
 	],
 	"noteNameFormat": "{{title}}",
-	"path": "Clippings"
+	"path": "References"
 }
