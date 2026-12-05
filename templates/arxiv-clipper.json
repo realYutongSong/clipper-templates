@@ -2,7 +2,7 @@
 	"schemaVersion": "0.1.0",
 	"name": "Arxiv",
 	"behavior": "create",
-	"noteContentFormat": "",
+	"noteContentFormat": "{{meta:property:og:description}}",
 	"properties": [
 		{
 			"name": "title",
@@ -28,16 +28,6 @@
 			"name": "created",
 			"value": "{{date}}",
 			"type": "date"
-		},
-		{
-			"name": "type",
-			"value": "",
-			"type": "multitext"
-		},
-		{
-			"name": "description",
-			"value": "",
-			"type": "text"
 		},
 		{
 			"name": "tags",
