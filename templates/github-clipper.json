@@ -1,0 +1,43 @@
+{
+	"schemaVersion": "0.1.0",
+	"name": "Github",
+	"behavior": "create",
+	"noteContentFormat": "",
+	"properties": [
+		{
+			"name": "title",
+			"value": "{{title}}",
+			"type": "text"
+		},
+		{
+			"name": "source",
+			"value": "{{url}}",
+			"type": "text"
+		},
+		{
+			"name": "created",
+			"value": "{{date}}",
+			"type": "date"
+		},
+		{
+			"name": "type",
+			"value": "",
+			"type": "multitext"
+		},
+		{
+			"name": "description",
+			"value": "",
+			"type": "text"
+		},
+		{
+			"name": "tags",
+			"value": "repositories",
+			"type": "multitext"
+		}
+	],
+	"triggers": [
+		"/^https:\\/\\/github\\.com\\/[^/]+\\/[^/]+\\/?$/"
+	],
+	"noteNameFormat": "{{meta:name:octolytics-dimension-repository_nwo|replace:\"/\":\" – \"}}",
+	"path": "References"
+}

@@ -12,3 +12,4 @@ Specific Websites
 - [Wikipedia](/templates/wikipedia-clipper.json)
 - [Youtube](/templates/youtube-clipper.json)
 - [Arxiv](/templates/arxiv-clipper.json)
+- [Github](/templates/github-clipper.json)
