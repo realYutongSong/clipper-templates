@@ -1,6 +1,6 @@
 {
 	"schemaVersion": "0.1.0",
-	"name": "Paper",
+	"name": "Arxiv",
 	"behavior": "create",
 	"noteContentFormat": "",
 	"properties": [
@@ -21,7 +21,7 @@
 		},
 		{
 			"name": "published",
-			"value": "{{published}}",
+			"value": "{{meta:name:citation_date}}",
 			"type": "date"
 		},
 		{
@@ -48,6 +48,6 @@
 	"triggers": [
 		"https://arxiv.org/abs/"
 	],
-	"noteNameFormat": "{{title}}",
+	"noteNameFormat": "{{title|replace:\":\":\" –\"}}",
 	"path": "References"
 }
